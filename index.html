@@ -16,6 +16,25 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div id="server-status-bar" style="display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 12px;background:#0a0a0a;border-bottom:1px solid #330000;font-family:Arial,sans-serif;font-size:15px;font-weight:bold;letter-spacing:1px;color:#eee">
+  <span id="status-dot" style="width:14px;height:14px;border-radius:50%;background:#888;box-shadow:0 0 10px #888;display:inline-block"></span>
+  <span id="status-text">Checking server...</span>
+</div>
+<script>
+(function(){
+  var dot=document.getElementById('status-dot'), txt=document.getElementById('status-text');
+  function check(){
+    fetch('https://img.shields.io/website.json?url=http%3A%2F%2F157.173.207.135%3A54400&_='+Date.now())
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d.message==='up'){dot.style.background='#2ecc40';dot.style.boxShadow='0 0 12px #2ecc40';txt.textContent='SERVER ONLINE';txt.style.color='#2ecc40';}
+        else{dot.style.background='#ff4136';dot.style.boxShadow='0 0 12px #ff4136';txt.textContent='SERVER OFFLINE';txt.style.color='#ff4136';}
+      })
+      .catch(function(){txt.textContent='SERVER STATUS UNKNOWN';});
+  }
+  check(); setInterval(check,60000);
+})();
+</script>
 
 <div style="position:relative;width:100%;aspect-ratio:16/5;overflow:hidden;background:#000">
   <video autoplay muted loop playsinline poster="wickedxi-banner.jpg"
