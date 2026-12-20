@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>WickedXI Weekly</title>
+    <link>https://wickedxi.github.io/</link>
+    <atom:link href="https://wickedxi.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <copyright>© 2026 WickedXI</copyright>
+    <description>A new episode every week from WickedXI, a free fan-run level 99 game server: what's happening on the server, events, new players and how to join. WickedXI is fan-run and not affiliated with or endorsed by Square Enix.</description>
+    <itunes:author>WickedXI</itunes:author>
+    <itunes:summary>A new episode every week from WickedXI, a free fan-run level 99 game server: what's happening on the server, events, new players and how to join.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>1WickedMoon</itunes:name>
+      <itunes:email>wickedmoon79@outlook.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://wickedxi.github.io/podcast/cover.jpg"/>
+    <image>
+      <url>https://wickedxi.github.io/podcast/cover.jpg</url>
+      <title>WickedXI Weekly</title>
+      <link>https://wickedxi.github.io/</link>
+    </image>
+    <itunes:category text="Leisure">
+      <itunes:category text="Video Games"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <item>
+      <title>Nobody Quits Over Twelve Dollars</title>
+      <description>Why WickedXI was built free, the first new player joining, starter gil, the Starlight Celebration, and how to join. Looking for players and 2 GMs!</description>
+      <itunes:summary>Why WickedXI was built free, the first new player joining, starter gil, the Starlight Celebration, and how to join. Looking for players and 2 GMs!</itunes:summary>
+      <enclosure url="https://wickedxi.github.io/podcast/WickedXI-Weekly-Nobody-Quits.mp3" length="5403620" type="audio/mpeg"/>
+      <guid isPermaLink="false">wickedxi-weekly-ep1</guid>
+      <pubDate>Sat, 19 Dec 2026 21:06:09 GMT</pubDate>
+      <itunes:duration>336</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://wickedxi.github.io/#podcast</link>
+    </item>
+  </channel>
+</rss>
