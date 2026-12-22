@@ -26,6 +26,20 @@
     <itunes:type>episodic</itunes:type>
 
     <item>
+      <title>Starlight Week on WickedXI</title>
+      <description>Christmas week on WickedXI: the Starlight Celebration live all December, starter kit and Odin quest, honest server status, WickedSongs, and how to join. Looking for players and 2 help-first GMs!</description>
+      <itunes:summary>Christmas week on WickedXI: the Starlight Celebration live all December, starter kit and Odin quest, honest server status, WickedSongs, and how to join. Looking for players and 2 help-first GMs!</itunes:summary>
+      <enclosure url="https://wickedxi.github.io/podcast/WickedXI-Weekly-Starlight-Week.mp3" length="5162852" type="audio/mpeg"/>
+      <guid isPermaLink="false">wickedxi-weekly-ep2</guid>
+      <pubDate>Tue, 22 Dec 2026 19:16:57 GMT</pubDate>
+      <itunes:duration>321</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://wickedxi.github.io/#podcast</link>
+    </item>
+
+    <item>
       <title>Nobody Quits Over Twelve Dollars</title>
       <description>Why WickedXI was built free, the first new player joining, starter gil, the Starlight Celebration, and how to join. Looking for players and 2 GMs!</description>
       <itunes:summary>Why WickedXI was built free, the first new player joining, starter gil, the Starlight Celebration, and how to join. Looking for players and 2 GMs!</itunes:summary>
