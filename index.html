@@ -230,5 +230,44 @@
 <script data-goatcounter="https://wickedxi.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 
+
+<!-- Wicked Aw Yeah theme player -->
+<style>
+#wicked-theme-btn{position:fixed;left:14px;bottom:14px;z-index:9999;background:#1a0505;color:#f5e6e6;border:2px solid #b3001b;border-radius:999px;padding:10px 16px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.6)}
+#wicked-theme-btn:hover{background:#2b0808}
+</style>
+<audio id="wicked-theme" src="https://wickedxi.github.io/wickedsongs/Wicked_Aw_Yeah.mp3" preload="auto"></audio>
+<button id="wicked-theme-btn" type="button" aria-label="Play Wicked Aw Yeah, the song about why WickedXI was made">&#9654; Wicked Aw Yeah</button>
+<script>
+(function(){
+  var audio=document.getElementById('wicked-theme');
+  var btn=document.getElementById('wicked-theme-btn');
+  var userPaused=false;
+  function label(){btn.innerHTML=(audio.paused?'&#9654; ':'&#10073;&#10073; ')+'Wicked Aw Yeah';}
+  function play(){
+    document.querySelectorAll('audio').forEach(function(a){if(a!==audio&&!a.paused)a.pause();});
+    var p=audio.play(); if(p&&p.catch)p.catch(function(){});
+  }
+  audio.addEventListener('play',label);
+  audio.addEventListener('pause',label);
+  audio.addEventListener('ended',label);
+  document.querySelectorAll('audio').forEach(function(a){
+    if(a!==audio)a.addEventListener('play',function(){if(!audio.paused)audio.pause();});
+  });
+  btn.addEventListener('click',function(e){
+    e.stopPropagation();
+    if(audio.paused){userPaused=false;play();}else{userPaused=true;audio.pause();}
+  });
+  function firstTouch(){
+    if(!userPaused&&audio.paused)play();
+    document.removeEventListener('pointerdown',firstTouch);
+    document.removeEventListener('keydown',firstTouch);
+  }
+  document.addEventListener('pointerdown',firstTouch);
+  document.addEventListener('keydown',firstTouch);
+  play();
+  label();
+})();
+</script>
 </body>
 </html>
