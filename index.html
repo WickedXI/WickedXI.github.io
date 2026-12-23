@@ -258,16 +258,17 @@
     e.stopPropagation();
     if(audio.paused){userPaused=false;play();}else{userPaused=true;audio.pause();}
   });
-  function firstTouch(){
-    if(!userPaused&&audio.paused)play();
-    document.removeEventListener('pointerdown',firstTouch);
-    document.removeEventListener('keydown',firstTouch);
-  }
-  document.addEventListener('pointerdown',firstTouch);
-  document.addEventListener('keydown',firstTouch);
-  play();
-  label();
-})();
+  function firstTouch(e){
+      if(e&&e.target===btn)return;
+      if(!userPaused&&audio.paused)play();
+      document.removeEventListener('pointerdown',firstTouch);
+      document.removeEventListener('keydown',firstTouch);
+    }
+    document.addEventListener('pointerdown',firstTouch);
+    document.addEventListener('keydown',firstTouch);
+    play();
+    label();
+  })();
 </script>
 </body>
 </html>
